@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0647-palindromic-substrings) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0042-trapping-rain-water) |
+| [0234-palindrome-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -374,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0142-linked-list-cycle-ii](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
