@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0136-single-number) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0047-permutations-ii) |
+| [0088-merge-sorted-array](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0217-contains-duplicate) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/siddiquio786anas-crypto/LeetCodeProblems/tree/master/0189-rotate-array) |
